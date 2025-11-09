@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sweet Crumbs Bakery</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-row">
+      <h1 class="logo">Sweet Crumbs</h1>
+      <nav class="nav" id="nav">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button id="nav-toggle" class="nav-toggle">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div>
+          <h2>Handmade pastries &amp; artisan bread</h2>
+          <p class="lead">Fresh every morning. Baked with love using locally-sourced ingredients.</p>
+          <p><a class="btn" href="menu.html">View our menu</a></p>
+        </div>
+        <img src="https://images.unsplash.com/photo-1542281286-9e0a16bb7366?q=80&w=1400&auto=format&fit=crop&ixlib=rb-4.0.3&s=6b2b6f7d3f5f4b20a9c4b5b6d44e5b0f" alt="fresh pastries"/>
+      </div>
+    </section>
+
+    <section class="featured container">
+      <h3>Today's Favorites</h3>
+      <div class="grid">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=ab3cc9b6c4a4cfb1e0c6bde8f4a4d15f" alt="sourdough"/>
+          <h4>Sourdough Loaf</h4>
+          <p>Crusty, tangy, and full of character.</p>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=6c9b5f6bb5a2f8e1d3ef8c4e9a2f7b5c" alt="croissant"/>
+          <h4>Butter Croissant</h4>
+          <p>Flaky, layered, and buttery — a morning classic.</p>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1554160195-e8ec2e95dd54?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=6c9b5f6bb5a2f8e1d3ef8c4e9a2f7b5c" alt="cupcake"/>
+          <h4>Vanilla Cupcake</h4>
+          <p>Light sponge with velvety vanilla frosting.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Sweet Crumbs Bakery — 123 Baker St, Hometown</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
